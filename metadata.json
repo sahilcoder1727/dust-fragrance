@@ -1,0 +1,12 @@
+{
+  "name": "Dust Fragrance - The Marwari Legacy",
+  "description": "A high-end cinematic experience exploring the royal world of Marwari horses and Rajasthani horse culture.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "Animations",
+    "Audio Integration",
+    "Video Integration"
+  ]
+}
