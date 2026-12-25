@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Dust Fragrance: The Marwari Legacy
 
-# Run and deploy your AI Studio app
+A cinematic single-page website about Marwari horses and Rajasthani horse culture, with scroll-driven motion and sound.
 
-This contains everything you need to run your app locally.
+**Live:** https://dust-fragrance.vercel.app
 
-View your app in AI Studio: https://ai.studio/apps/1e217288-ba74-4f42-97de-43247c7f1547
+## Features
 
-## Run Locally
+- Scroll progress and section animations built with Motion
+- Horse sound effects, with a fallback for browsers that block autoplay
+- Sound toggle backed by a small Zustand store
+- Custom cursor and background effects
+- Sections for history, events, featured videos, gallery and contact
 
-**Prerequisites:**  Node.js
+## Tech stack
 
+React 19, TypeScript, Vite, Tailwind CSS 4, Motion, Zustand, Lucide icons. Deployed on Vercel.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Run locally
+
+```bash
+git clone https://github.com/sahilcoder1727/dust-fragrance.git
+cd dust-fragrance
+npm install
+npm run dev
+```
+
+The dev server runs at http://localhost:3000. The project was started in Google AI Studio.
